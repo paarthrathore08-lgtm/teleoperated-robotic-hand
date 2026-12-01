@@ -82,7 +82,7 @@ More details, analysis and graphs are in the [project report](docs/project-repor
 
 Paarth Rathore
 
-B.Tech Automation and Robotics, USAR, GGSIPU East Delhi Campus. Guided by Dr. Amanpreet Singh.
+B.Tech Automation and Robotics, USAR, GGSIPU East Delhi Campus
 
 ## Credits
 
